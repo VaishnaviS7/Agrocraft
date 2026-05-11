@@ -907,24 +907,24 @@
                          <div class="card">
 
                               <div class="card-body">
-                                   <h5 class="card-title font-weight-bold text-center">Insert Product</h5>
-                                   <p class="card-text">*#*,insert,password,product title,product category , product type , product stock ,MRP,Base Price, product keywords , product description ,product delivery</p>
+                                   <h5 class="card-title font-weight-bold text-center">SMS Details</h5>
+                                   <p class="card-text">Admin sms number</p>
 
                               </div>
                          </div>
                          <div class="card">
 
                               <div class="card-body">
-                                   <h5 class="card-title font-weight-bold text-center">Update Product</h5>
-                                   <p class="card-text">*#*,update,password,product title,product category , product type , product stock ,MRP,Base Price, product keywords , product description ,product delivery</p>
+                                   <h5 class="card-title font-weight-bold text-center">Email details</h5>
+                                   <p class="card-text"> Admin Email details</p>
 
                               </div>
                          </div>
                          <div class="card">
 
                               <div class="card-body">
-                                   <h5 class="card-title font-weight-bold text-center">Delete Product</h5>
-                                   <p class="card-text">*#*,delete,password,hgfgvhbjnkllkjhgfdproduct #*,delete,password,hgfgvhbjnkllkjhgfdproduct t#*,delete,password,hgfgvhbjnkllkjhgfdproduct t#*,delete,password,hgfgvhbjnkllkjhgfdproduct t#*,delete,password,hgfgvhbjnkllkjhgfdproduct t#*,delete,password,hgfgvhbjnkllkjhgfdproduct t#*,delete,password,hgfgvhbjnkllkjhgfdproduct t title,MRP</p>
+                                   <h5 class="card-title font-weight-bold text-center">Contact details</h5>
+                                   <p class="card-text"> Admin contact details</p>
                                    <p></p>
                                    <p></p>
                               </div>

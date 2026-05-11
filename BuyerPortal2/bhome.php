@@ -482,16 +482,7 @@ include("../Functions/functions.php");
             </h1>
     
         </div>
-        <div class="gallery-grid">
-            <div class="gallery-item"><img src="../Images/Homepage/farmer.png" alt="Gallery 1"></div>
-            <div class="gallery-item"><img src="./img/events/e2.jpg" alt="Gallery 2"></div>
-            <div class="gallery-item"><img src="./img/events/e3.jpg" alt="Gallery 3"></div>
-            <div class="gallery-item"><img src="./img/events/e4.jpg" alt="Gallery 4"></div>
-            <div class="gallery-item"><img src="./img/events/e5.jpg" alt="Gallery 5"></div>
-            <div class="gallery-item"><img src="./img/events/e6.jpg" alt="Gallery 6"></div>
-            <div class="gallery-item"><img src="./img/events/e7.jpg" alt="Gallery 7"></div>
-            <div class="gallery-item"><img src="./img/events/e8.jpg" alt="Gallery 8"></div>
-        </div>
+        
     </section>
 
     <section class="products container">
